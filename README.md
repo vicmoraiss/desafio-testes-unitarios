@@ -1,7 +1,3 @@
-Aqui está um **README.md** bem estruturado, limpo e pronto para uso no seu repositório:
-
----
-
 # 🧪 DIO - Trilha .NET
 
 ## Testes Unitários com C#
